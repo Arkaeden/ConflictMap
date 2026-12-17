@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-16T22:53:16.496011+00:00",
+  "lastUpdated": "2026-12-17T02:59:49.638073+00:00",
   "incidents": [
     {
       "id": "inc_0",
       "type": "diplomatic",
       "actor": "iran",
       "location": "Tehran",
-      "title": "Canada spy chief says threats rising from Russia, Iran and China, does not list India",
-      "blurb": "By Maria ChengOTTAWA, Dec 16 (Reuters) - The director of Canada's spy agency said on Wednesday in an annual speech that the country is facing increasing security threats from Russia, Iran and China, but he did not name India, which former Prime Minister Justin Trudeau alleged ...",
-      "time": "2026-12-16 22:53 UTC",
-      "timestamp": 1797461596,
+      "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+      "blurb": "By Maria ChengOTTAWA, Dec 16 (Reuters) - The director of Canada's spy agency said on Wednesday that the country is facing increasing security threats from Russia, Iran and China, but he did not name India, which former Prime Minister Justin Trudeau alleged was involved in assa...",
+      "time": "2026-12-17 02:59 UTC",
+      "timestamp": 1797476389,
       "source": "Al-Monitor"
     },
     {
@@ -19,8 +19,8 @@
       "location": "Jerusalem",
       "title": "Israel approves the advancement of new settlement plans in occupied West Bank",
       "blurb": "JERUSALEM, Dec 16 (Reuters) - Israel's Higher Planning Council approved the advancement of plans for 3,104 housing units in the occupied West Bank on Wednesday, according to settlements watchdog Peace Now, in a move likely to spark global ire at Israel's new government.U.N. bo...",
-      "time": "2026-12-16 08:53 UTC",
-      "timestamp": 1797411196,
+      "time": "2026-12-16 12:59 UTC",
+      "timestamp": 1797425989,
       "source": "Al-Monitor"
     },
     {
@@ -30,8 +30,8 @@
       "location": "Tehran",
       "title": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
       "blurb": "Dec 16 (Reuters) - US Senate Majority Leader John Thunesaid on Wednesday that there did not appear to be a path toward bipartisan agreement on language to limit President Donald Trump's Iran war as part of talks aimed at advancing a major defense policy bill.\"We didn't find a ...",
-      "time": "2026-12-15 18:53 UTC",
-      "timestamp": 1797360796,
+      "time": "2026-12-15 22:59 UTC",
+      "timestamp": 1797375589,
       "source": "Al-Monitor"
     },
     {
@@ -41,8 +41,8 @@
       "location": "Tehran",
       "title": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran",
       "blurb": "OTTAWA, Dec 16 (Reuters) - Canada's spy chief said on Wednesday a series of drive-by shootings targeting synagogues, Jewish-owned businesses and the US Consulate in Toronto this year bears \"the hallmarks of Iraniantradecraft.\"Dan Rogers, the director of the Canadian Security I...",
-      "time": "2026-12-15 04:53 UTC",
-      "timestamp": 1797310396,
+      "time": "2026-12-15 08:59 UTC",
+      "timestamp": 1797325189,
       "source": "Al-Monitor"
     },
     {
@@ -52,8 +52,8 @@
       "location": "Baghdad",
       "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
       "blurb": "Dec 16 (Reuters) - Drones attacks hit two oil tankers near Iraq's Basra port, setting one ablaze and prompting the evacuation of both vessels' crews, security and port officials said on Wednesday.The Iraqi government said in a statement that unidentified drones had targeted se...",
-      "time": "2026-12-14 14:53 UTC",
-      "timestamp": 1797259996,
+      "time": "2026-12-14 18:59 UTC",
+      "timestamp": 1797274789,
       "source": "Al-Monitor"
     },
     {
@@ -63,8 +63,8 @@
       "location": "Strait of Hormuz",
       "title": "Iran's blockade dilemma: Escalate in Hormuz or risk economic collapse",
       "blurb": "With its oil lifeline squeezed, currency collapsing and inflation rising, Iran's options have narrowed, forcing it to take on the US naval blockade, a strategy that risks a wider Gulf confrontation.",
-      "time": "2026-12-14 00:53 UTC",
-      "timestamp": 1797209596,
+      "time": "2026-12-14 04:59 UTC",
+      "timestamp": 1797224389,
       "source": "Al-Monitor"
     },
     {
@@ -74,8 +74,8 @@
       "location": "Damascus",
       "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
       "blurb": "By Yomna Ehab and Ahmed TolbaDec 16 (Reuters) - At least four Nepalese peacekeepers were killed and several were injured when a shell fired by the Israeli military hit a United Nations facility in southern Syria on Wednesday.UN peacekeeping chief Jean-Pierre Lacroix said the p...",
-      "time": "2026-12-11 16:53 UTC",
-      "timestamp": 1797007996,
+      "time": "2026-12-11 20:59 UTC",
+      "timestamp": 1797022789,
       "source": "Al-Monitor"
     },
     {
@@ -85,8 +85,8 @@
       "location": "Damascus",
       "title": "US seeks to revive Syria-Israel talks after change of Israeli government",
       "blurb": "By Feras DalateyDAMASCUS, Dec 16 (Reuters) - The United States is seeking a resumption of negotiations between Israel and Syria following the advent of a new Israeli government, US special envoy Thomas Barrack said on Wednesday.Barrack's remarks came shortly before two Nepales...",
-      "time": "2026-12-11 02:53 UTC",
-      "timestamp": 1796957596,
+      "time": "2026-12-11 06:59 UTC",
+      "timestamp": 1796972389,
       "source": "Al-Monitor"
     },
     {
@@ -96,19 +96,19 @@
       "location": "Damascus",
       "title": "Iraq signs deals with US oil majors as Zaidi challenges Iran-backed militias",
       "blurb": "US presidential envoy for Iraq and Syria Tom Barrack has called the deals a \"first step to a multi-year commitment of billions of dollars of investment by American companies in the future of Iraq and its people.\"",
-      "time": "2026-12-10 12:53 UTC",
-      "timestamp": 1796907196,
+      "time": "2026-12-10 16:59 UTC",
+      "timestamp": 1796921989,
       "source": "Al-Monitor"
     },
     {
       "id": "inc_9",
-      "type": "missile",
+      "type": "diplomatic",
       "actor": "israel",
       "location": "Damascus",
-      "title": "Israeli strike in Syria kills 2 UN peacekeepers, PM voices regret",
-      "blurb": "Israel killed two UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing. The shelling took place in an area of southern S...",
-      "time": "2026-12-08 04:53 UTC",
-      "timestamp": 1796705596,
+      "title": "Israel kills 4 UN peacekeepers in Syria, voices regret",
+      "blurb": "Israel killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing. The killing of the peacekeepers took place in a...",
+      "time": "2026-12-08 08:59 UTC",
+      "timestamp": 1796720389,
       "source": "Al-Monitor"
     },
     {
@@ -118,8 +118,8 @@
       "location": "Gaza City",
       "title": "Pope Leo tells Israeli president of his concern for Gaza and West Bank",
       "blurb": "By Joshua McElweeVATICAN CITY, Dec 16 (Reuters) - Pope Leo held a phone call on Wednesday with Israeli President Isaac Herzog, the Vatican said, and expressed concern for the humanitarian situation for Palestinians in Gaza and about violence against civilians in the occupied W...",
-      "time": "2026-12-07 14:53 UTC",
-      "timestamp": 1796655196,
+      "time": "2026-12-07 18:59 UTC",
+      "timestamp": 1796669989,
       "source": "Al-Monitor"
     },
     {
@@ -129,218 +129,9 @@
       "location": "Eastern Med",
       "title": "US ends Sudan\u2019s temporary protected status despite civil war",
       "blurb": "More than 2,000 Sudanese nationals were protected from deportation under the program.",
-      "time": "2026-12-07 00:53 UTC",
-      "timestamp": 1796604796,
+      "time": "2026-12-07 04:59 UTC",
+      "timestamp": 1796619589,
       "source": "Al-Monitor"
-    },
-    {
-      "id": "inc_12",
-      "type": "diplomatic",
-      "actor": "usa",
-      "location": "Riyadh",
-      "title": "US embassy in Riyadh urges \u2018heightened vigilance\u2019 for Americans in Middle East",
-      "blurb": "US embassy in Riyadh urges \u2018heightened vigilance\u2019 for Americans in Middle East The US mission in Saudi Arabia urged US citizens in the Middle East to \u201cexercise heightened vigilance due to the increased threat of armed attacks\u201d from the Houthis on American officials and facilit...",
-      "time": "2026-12-16 22:53 UTC",
-      "timestamp": 1797461596,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_13",
-      "type": "diplomatic",
-      "actor": "host",
-      "location": "Eastern Med",
-      "title": "Saudi Arabia says no casualties from attack on Jazan power plant",
-      "blurb": "Saudi Arabia says no casualties from attack on Jazan power plant An attack on a power generation plant in Saudi Arabia's Jazan region on Wednesday caused no casualties but disrupted electricity supplies to a limited number of subscribers, the Saudi state news agency reported, ...",
-      "time": "2026-12-16 08:53 UTC",
-      "timestamp": 1797411196,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_14",
-      "type": "missile",
-      "actor": "proxy",
-      "location": "Sanaa",
-      "title": "One person killed in Houthi shelling of Taiz as 80 percent suffer from food insecurity",
-      "blurb": "One person killed in Houthi shelling of Taiz as 80 percent suffer from food insecurity One civilian was killed and three others were injured, including a child, in Houthi shelling of Yemen's Taiz, according to local authorities. The Taiz Siege Affairs Office said the attack ta...",
-      "time": "2026-12-15 18:53 UTC",
-      "timestamp": 1797360796,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_15",
-      "type": "diplomatic",
-      "actor": "iran",
-      "location": "Tehran",
-      "title": "China not buying oil from Iran, US treasury secretary says",
-      "blurb": "China not buying oil from Iran, US treasury secretary says US Treasury Secretary Scott Bessent said on Wednesday that China is buying \u201czero\u201d oil from Iran, despite previously accounting for as much as 90 percent of Iranian oil exports. \u201cFor the first time since Iran started ex...",
-      "time": "2026-12-15 04:53 UTC",
-      "timestamp": 1797310396,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_16",
-      "type": "naval",
-      "actor": "host",
-      "location": "Baghdad",
-      "title": "UKMTO reports tanker struck near Iraq's port of Basra",
-      "blurb": "UKMTO reports tanker struck near Iraq's port of Basra The UK Maritime Trade Operations (UKMTO) said in a statement on Wednesday that it had received a \"time-late report\" from a verified source that a tanker was struck by an \"unknown projectile\" near Iraq's port of Basra on the...",
-      "time": "2026-12-14 14:53 UTC",
-      "timestamp": 1797259996,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_17",
-      "type": "diplomatic",
-      "actor": "host",
-      "location": "Eastern Med",
-      "title": "UAE's Nusseibeh no closer to secretary general role with UN Security Council divided",
-      "blurb": "UAE's Nusseibeh no closer to secretary general role with UN Security Council divided Submitted by MEE staff on Wed, 12/16/2026 - 20:23 The permanent members of the council are expected to meet on Thursday, with a caretaker secretary likely to take over Emirati official Lana Nu...",
-      "time": "2026-12-14 00:53 UTC",
-      "timestamp": 1797209596,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_18",
-      "type": "airstrike",
-      "actor": "proxy",
-      "location": "Sanaa",
-      "title": "Yemen's Saudi-backed government forces strike Taiz",
-      "blurb": "Yemen's Saudi-backed government forces strike Taiz Yemeni military warplanes have targeted Houthi positions with two air strikes in Sabr and two in al-Arish, east of Taiz city, according to reports from local media. Fighting between Yemen's Saudi-backed government and the Hout...",
-      "time": "2026-12-13 10:53 UTC",
-      "timestamp": 1797159196,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_19",
-      "type": "naval",
-      "actor": "iran",
-      "location": "Tehran",
-      "title": "Iran accuses Gulf countries of aiding war",
-      "blurb": "Iran accuses Gulf countries of aiding war Iranian foreign ministry spokesperson Esmaeil Baghaei accused regional countries of supporting US \u201caggression\u201d against Tehran. \u201cAmericans explicitly admitted at least 14 times that Kuwait, Bahrain, Saudi Arabia, the UAE, and Jordan par...",
-      "time": "2026-12-12 20:53 UTC",
-      "timestamp": 1797108796,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_20",
-      "type": "diplomatic",
-      "actor": "host",
-      "location": "Eastern Med",
-      "title": "Massad Boulos floats selling $6bn in military transport plans to Libya's divided governments: Report",
-      "blurb": "Massad Boulos floats selling $6bn in military transport plans to Libya's divided governments: Report Submitted by MEE staff on Wed, 12/16/2026 - 19:26 Sale would come as part of efforts to unify Libya around two rival families in a 'big pact' Massad Boulos, senior advisor and ...",
-      "time": "2026-12-12 06:53 UTC",
-      "timestamp": 1797058396,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_21",
-      "type": "naval",
-      "actor": "iran",
-      "location": "Tehran",
-      "title": "Iran announces winter power cuts to address energy crisis",
-      "blurb": "Iran announces winter power cuts to address energy crisis Iran announced on Wednesday two hours of scheduled daily power cuts for households amid an energy shortage during winter as a result of the US war and naval blockade on the country. \u201cWe hope that with the cooperation of...",
-      "time": "2026-12-11 16:53 UTC",
-      "timestamp": 1797007996,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_22",
-      "type": "naval",
-      "actor": "proxy",
-      "location": "Sanaa",
-      "title": "Houthis strike Jazan power plant, Saudi-led coalition says",
-      "blurb": "Houthis strike Jazan power plant, Saudi-led coalition says The Saudi-led coalition said on Wednesday that a projectile launched by Yemen\u2019s Houthis hit a power plant in Jazan on the Red Sea, bordering Yemen. Spokesman Turki al-Maliki said in a post on X that the Houthis\u2019 \u201csyste...",
-      "time": "2026-12-11 02:53 UTC",
-      "timestamp": 1796957596,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_23",
-      "type": "diplomatic",
-      "actor": "iran",
-      "location": "Tehran",
-      "title": "No path forward on Iran war funding restrictions, US senate majority leader says",
-      "blurb": "No path forward on Iran war funding restrictions, US senate majority leader says US Senate Majority Leader John Thune on Wednesday said lawmakers have not agreed on funding restrictions for the Iran war. \u201cAt \u2060least at \u2060the moment, we \u2060don\u2019t have \u2060a \u2060path forward,\u201d Thune, the o...",
-      "time": "2026-12-10 12:53 UTC",
-      "timestamp": 1796907196,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_24",
-      "type": "diplomatic",
-      "actor": "host",
-      "location": "Sanaa",
-      "title": "Saudi Arabia issues, then lifts alert for province bordering Yemen",
-      "blurb": "Saudi Arabia issues, then lifts alert for province bordering Yemen Saudi Arabia's civil defence issued an alert warning of \"potential danger\" in the Jazan province near the border with Yemen on Wednesday. Shortly after, the civil defence lifted the alert, writing in a statemen...",
-      "time": "2026-12-09 22:53 UTC",
-      "timestamp": 1796856796,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_25",
-      "type": "diplomatic",
-      "actor": "israel",
-      "location": "Damascus",
-      "title": "Four dead from Israeli strike on UN facility in Syria",
-      "blurb": "Four dead from Israeli strike on UN facility in Syria The death toll from the Israeli attack on the UN site in southern Syria has risen to four, Al Jazeera reported on Wednesday. Several other peacekeepers were wounded in the attack and have been transported to a field hospita...",
-      "time": "2026-12-09 08:53 UTC",
-      "timestamp": 1796806396,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_26",
-      "type": "diplomatic",
-      "actor": "israel",
-      "location": "Jerusalem",
-      "title": "Far-right group submits plans for new Israeli settlement in Sheikh Jarrah",
-      "blurb": "Far-right group submits plans for new Israeli settlement in Sheikh Jarrah A far-right Israeli settler organisation has submitted plans to establish a new settlement in Sheikh Jarrah, a Palestinian neighbourhood in occupied East Jerusalem. Haaretz reported on Wednesday that Ama...",
-      "time": "2026-12-08 18:53 UTC",
-      "timestamp": 1796755996,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_27",
-      "type": "diplomatic",
-      "actor": "host",
-      "location": "Eastern Med",
-      "title": "Judges \u2018deliberately misused\u2019 court process to \u2018send a message\u2019 in Palestine Action lawyer contempt case",
-      "blurb": "Judges \u2018deliberately misused\u2019 court process to \u2018send a message\u2019 in Palestine Action lawyer contempt case Judges attempting to prosecute a leading barrister who represented Palestine Action activists \u201cdeliberately misused\u201d court process in order to \u201csend a message\u201d, a court of ...",
-      "time": "2026-12-08 04:53 UTC",
-      "timestamp": 1796705596,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_28",
-      "type": "naval",
-      "actor": "host",
-      "location": "Strait of Hormuz",
-      "title": "Multiple deaths after tanker attacked off Djibouti coast: UKMTO",
-      "blurb": "Multiple deaths after tanker attacked off Djibouti coast: UKMTO The UK Maritime Trade Operations (UKMTO) said on Wednesday that there have been reports of multiple deaths after an an \u201cunknown projectile\u201d hit a tanker transiting through the Strait of Hormuz. The vessel was stru...",
-      "time": "2026-12-07 14:53 UTC",
-      "timestamp": 1796655196,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_29",
-      "type": "diplomatic",
-      "actor": "israel",
-      "location": "Damascus",
-      "title": "Nepal\u2019s foreign minister speaks to Syrian, Israeli officials after UN attack",
-      "blurb": "Nepal\u2019s foreign minister speaks to Syrian, Israeli officials after UN attack Nepalese Foreign Minister Shisir Khanal described the Israeli attack which killed three Nepali UN peacekeepers on Wednesday as \u201cunacceptable\u201d. In a post on X, Khanal strongly condemned the attack as a...",
-      "time": "2026-12-07 00:53 UTC",
-      "timestamp": 1796604796,
-      "source": "Middle East Eye"
-    },
-    {
-      "id": "inc_30",
-      "type": "naval",
-      "actor": "iran",
-      "location": "Strait of Hormuz",
-      "title": "IRGC says four oil tankers exploded near Strait of Hormuz",
-      "blurb": "IRGC says four oil tankers exploded near Strait of Hormuz Iran's Islamic Revolutionary Guard Corps (IRGC) said on Wenesday that four \u201coffending oil tankers\u201d exploded and caught fire while transiting through the Strait of Hormuz. The IRGC navy said in a statement that two tanke...",
-      "time": "2026-12-05 20:53 UTC",
-      "timestamp": 1796503996,
-      "source": "Middle East Eye"
     }
   ],
   "movements": []
