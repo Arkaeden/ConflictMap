@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T00:19:22.536598+00:00",
+  "lastUpdated": "2026-12-31T07:41:12.604841+00:00",
   "incidents": [
     {
       "id": "inc_0",
@@ -8,8 +8,8 @@
       "location": "Tehran",
       "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
       "blurb": "By Steve Holland and Humeyra PamukWASHINGTON, Dec 30 (Reuters) - Top national security aides to US President Donald Trump gathered at hisMar-a-Lago club in Florida on Wednesday to discuss next steps on Iran, two people familiar with the meeting said.Trump has warned repeatedly...",
-      "time": "2026-12-31 00:19 UTC",
-      "timestamp": 1798676362,
+      "time": "2026-12-31 07:41 UTC",
+      "timestamp": 1798702872,
       "source": "Al-Monitor"
     },
     {
@@ -19,8 +19,8 @@
       "location": "Tehran",
       "title": "New York increases Times Square New Year's Eve security amid overseas conflicts",
       "blurb": "By Maria TsvetkovaNEW YORK, Dec 30 (Reuters) - New York City officials announced heightened counter-terrorism measures for the iconic New Year's Eve celebrations in Times Square, citing the US military campaign in Iran as hundreds of thousands are expected to gather in Midtown...",
-      "time": "2026-12-30 10:19 UTC",
-      "timestamp": 1798625962,
+      "time": "2026-12-30 17:41 UTC",
+      "timestamp": 1798652472,
       "source": "Al-Monitor"
     },
     {
@@ -30,8 +30,8 @@
       "location": "Eastern Med",
       "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
       "blurb": "MOSCOW, Dec 30 (Reuters) - A new round of US-coordinated peace talks between Russia and Ukraine could take place next month, Kremlin aide Yuri Ushakov said on Wednesday, following a phone call between Russian President Vladimir Putin and US President Donald Trump.US envoys Ste...",
-      "time": "2026-12-29 20:19 UTC",
-      "timestamp": 1798575562,
+      "time": "2026-12-30 03:41 UTC",
+      "timestamp": 1798602072,
       "source": "Al-Monitor"
     },
     {
@@ -41,8 +41,8 @@
       "location": "Tehran",
       "title": "US says Iran's IRGC members stranded in Thailand after flights grounded",
       "blurb": "Thailand is facing increased pressure over flights to and from Iran, and Iranian airlines are being impacted.",
-      "time": "2026-12-29 06:19 UTC",
-      "timestamp": 1798525162,
+      "time": "2026-12-29 13:41 UTC",
+      "timestamp": 1798551672,
       "source": "Al-Monitor"
     },
     {
@@ -52,8 +52,8 @@
       "location": "Eastern Med",
       "title": "Middle East banks restrict mobile app access abroad: What to know",
       "blurb": "New cybersecurity measures in Egypt, Jordan and Saudi Arabia require customers accessing banking apps from abroad to use local SIM cards.",
-      "time": "2026-12-26 22:19 UTC",
-      "timestamp": 1798323562,
+      "time": "2026-12-27 05:41 UTC",
+      "timestamp": 1798350072,
       "source": "Al-Monitor"
     },
     {
@@ -63,8 +63,8 @@
       "location": "Beirut",
       "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
       "blurb": "Dec 30 (Reuters) - The Israeli military said on Wednesday it had struck a weapons shipment in the northern Lebanese city of Tripoli that was intended for the Iran-backed Hezbollah group.The strike was a rare attack on predominantly Sunni Muslim northern Lebanon, which shares a...",
-      "time": "2026-12-24 14:19 UTC",
-      "timestamp": 1798121962,
+      "time": "2026-12-24 21:41 UTC",
+      "timestamp": 1798148472,
       "source": "Al-Monitor"
     },
     {
@@ -74,8 +74,8 @@
       "location": "Beirut",
       "title": "Israel says Hezbollah arms shipment hit in rare strike on Lebanon\u2019s Tripoli",
       "blurb": "An Israeli drone strike hit a Syrian-plated passenger bus in the northern city of Tripoli, with the military claiming it had targeted a Hezbollah weapons shipment from Syria.",
-      "time": "2026-12-24 00:19 UTC",
-      "timestamp": 1798071562,
+      "time": "2026-12-24 07:41 UTC",
+      "timestamp": 1798098072,
       "source": "Al-Monitor"
     },
     {
@@ -85,8 +85,8 @@
       "location": "Eastern Med",
       "title": "Greek government bans ministers from testifying in court over wiretapping scandal",
       "blurb": "ATHENS, Dec 30 (Reuters) - Greece's centre-right government on Wednesday did not grant its ministers permission to testify in a trial over a wiretapping scandal, citing national security, government sources said, months before a parliamentary election.The court is hearing anap...",
-      "time": "2026-12-21 16:19 UTC",
-      "timestamp": 1797869962,
+      "time": "2026-12-21 23:41 UTC",
+      "timestamp": 1797896472,
       "source": "Al-Monitor"
     },
     {
@@ -96,8 +96,8 @@
       "location": "Strait of Hormuz",
       "title": "US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review",
       "blurb": "The US-Israeli war with Iran upended the Middle East in 2026, killing Supreme Leader Ali Khamenei, drawing in the Gulf states and choking traffic through the Strait of Hormuz.",
-      "time": "2026-12-21 02:19 UTC",
-      "timestamp": 1797819562,
+      "time": "2026-12-21 09:41 UTC",
+      "timestamp": 1797846072,
       "source": "Al-Monitor"
     },
     {
@@ -107,9 +107,207 @@
       "location": "Jerusalem",
       "title": "Israel\u2019s Eisenkot stays in hotel as Netanyahu stalls PM residence exit: What to know",
       "blurb": "This is not the first time Netanyahu has delayed vacating the prime minister's official residence. In June 2021, Netanyahu remained at the Balfour Street residence for nearly a month after Naftali Bennett, the new premier, was sworn in.",
-      "time": "2026-12-20 12:19 UTC",
-      "timestamp": 1797769162,
+      "time": "2026-12-20 19:41 UTC",
+      "timestamp": 1797795672,
       "source": "Al-Monitor"
+    },
+    {
+      "id": "inc_10",
+      "type": "diplomatic",
+      "actor": "proxy",
+      "location": "Riyadh",
+      "title": "Explosion heard in Riyadh after Houthis threaten to target commercial tower",
+      "blurb": "Explosion heard in Riyadh after Houthis threaten to target commercial tower An explosion was heard in Riyadh late on Wednesday, AFP reported, after Yemen's Houthis warned that a commercial skyscraper in the Saudi capital had become a target. In a statement, the group called fo...",
+      "time": "2026-12-31 07:41 UTC",
+      "timestamp": 1798702872,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_11",
+      "type": "diplomatic",
+      "actor": "israel",
+      "location": "Jerusalem",
+      "title": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role",
+      "blurb": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role Pennsylvania Democratic Senator and staunch Israel backer John Fetterman has nabbed a coveted spot on the Senate Foreign Relations Committee this week, as the party prepares to take over Congress on 3...",
+      "time": "2026-12-30 17:41 UTC",
+      "timestamp": 1798652472,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_12",
+      "type": "diplomatic",
+      "actor": "israel",
+      "location": "Golan Heights",
+      "title": "Syria receives bodies of six men killed by Israel near Golan Heights",
+      "blurb": "Syria receives bodies of six men killed by Israel near Golan Heights Syria received on Wednesday the bodies of six men killed by Israeli forces earlier this month, with the Israeli army confirming the handover. On 4 December, the Israeli military announced the operation in its...",
+      "time": "2026-12-30 03:41 UTC",
+      "timestamp": 1798602072,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_13",
+      "type": "diplomatic",
+      "actor": "israel",
+      "location": "Jerusalem",
+      "title": "Weak investment?: Texas wants to divest from Israel Bonds and halt new purchases",
+      "blurb": "Weak investment?: Texas wants to divest from Israel Bonds and halt new purchases Submitted by Mounira Elsamra on Wed, 12/30/2026 - 21:21 Texas's outgoing comptroller says the bonds don't meet the 'safety, liquidity, and yield' thresholds of a smart investment Attendees hold an...",
+      "time": "2026-12-29 13:41 UTC",
+      "timestamp": 1798551672,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_14",
+      "type": "missile",
+      "actor": "proxy",
+      "location": "Sanaa",
+      "title": "One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say",
+      "blurb": "One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say Amid the exchange of fire between the Houthis and Yemeni government forces in Yemen's blockaded city of Taiz, a missile hit a residential neighbourhood on Wednesday. At least one person was k...",
+      "time": "2026-12-28 23:41 UTC",
+      "timestamp": 1798501272,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_15",
+      "type": "diplomatic",
+      "actor": "israel",
+      "location": "Damascus",
+      "title": "Israeli helicopter fire wounds civilian in Syria's Daraa",
+      "blurb": "Israeli helicopter fire wounds civilian in Syria's Daraa One person was wounded on Wednesday night when an Israeli helicopter opened fire on the outskirts of Abdin, a village in Syria's southern Daraa province, Syrian state media reported. Israeli forces had advanced into the ...",
+      "time": "2026-12-27 19:41 UTC",
+      "timestamp": 1798400472,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_16",
+      "type": "airstrike",
+      "actor": "israel",
+      "location": "Gaza City",
+      "title": "Two Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house",
+      "blurb": "Two Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house Two Palestinians were killed, and nine others were wounded when an Israeli helicopter bombed a house in the Bureij refugee camp in central Gaza on Wednesday evening, the Palestinian news a...",
+      "time": "2026-12-27 05:41 UTC",
+      "timestamp": 1798350072,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_17",
+      "type": "diplomatic",
+      "actor": "israel",
+      "location": "Jerusalem",
+      "title": "'Not going to interfere': Trump administration silent on US citizen detained by Israel",
+      "blurb": "'Not going to interfere': Trump administration silent on US citizen detained by Israel Submitted by Mounira Elsamra on Wed, 12/30/2026 - 18:14 Hatem Mohtaseb's wife says he is being held in Israel's notorious Ofer Prison US citizen Hatem Mohtaseb with his wife Jenna Hassan and...",
+      "time": "2026-12-26 15:41 UTC",
+      "timestamp": 1798299672,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_18",
+      "type": "drone",
+      "actor": "proxy",
+      "location": "Sanaa",
+      "title": "Yemen's Houthis say they struck tanker at Saudi port",
+      "blurb": "Yemen's Houthis say they struck tanker at Saudi port Yemen's Houthis said on Wednesday that they had targeted an oil tanker and carried out other attacks against Saudi Arabia, after maritime agencies reported that drones had struck a vessel at the Jazan refinery. The refinery ...",
+      "time": "2026-12-26 01:41 UTC",
+      "timestamp": 1798249272,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_19",
+      "type": "diplomatic",
+      "actor": "israel",
+      "location": "Beirut",
+      "title": "Hezbollah denies weapons on bus hit by Israel",
+      "blurb": "Hezbollah denies weapons on bus hit by Israel Hezbollah denied its weapons were on a bus Israel hit in the country's northern city of Tripoli on Wednesday, as Lebanon's army said an initial inspection showed no arms were on board. In its statement, the group decried \"the enemy...",
+      "time": "2026-12-25 11:41 UTC",
+      "timestamp": 1798198872,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_20",
+      "type": "diplomatic",
+      "actor": "proxy",
+      "location": "Beirut",
+      "title": "Iraq's al-Nujaba movement accepts order to dismantle brigade",
+      "blurb": "Iraq's al-Nujaba movement accepts order to dismantle brigade Iraq's Harakat Hezbollah al-Nujaba said on Wednesday that it respected the Iraqi premier's decision to integrate its brigade into government-sanctioned forces, but added it will remain committed to the \u201caxis of resis...",
+      "time": "2026-12-24 21:41 UTC",
+      "timestamp": 1798148472,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_21",
+      "type": "diplomatic",
+      "actor": "proxy",
+      "location": "Sanaa",
+      "title": "Guterres urges Houthis to free arbitrarily detained UN staff",
+      "blurb": "Guterres urges Houthis to free arbitrarily detained UN staff UN chief Antonio Guterres, who will step down as secretary-general this week, called on the Houthis on Wednesday to release all United Nations staff held in Yemen. \"As my term as secretary-general draws to a close, i...",
+      "time": "2026-12-24 07:41 UTC",
+      "timestamp": 1798098072,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_22",
+      "type": "diplomatic",
+      "actor": "proxy",
+      "location": "Riyadh",
+      "title": "Houthis say they attacked four sites across Saudi Arabia",
+      "blurb": "Houthis say they attacked four sites across Saudi Arabia Yemen's Houthis said on Wednesday they had carried out four military operations targeting sites across Saudi Arabia, including a power station in Riyadh, Jeddah port, Jazan Economic Port and Abha International Airport. S...",
+      "time": "2026-12-23 17:41 UTC",
+      "timestamp": 1798047672,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_23",
+      "type": "diplomatic",
+      "actor": "iran",
+      "location": "Tehran",
+      "title": "Democrats won Congress in 2026, but do not count on them to end Trump's wars in 2027",
+      "blurb": "Democrats won Congress in 2026, but do not count on them to end Trump's wars in 2027 Submitted by Marco Carnelos on Tue, 12/29/2026 - 08:35 Most of the party's representatives voted to continue funding military operations against Iran, while its leaders push for a harder line ...",
+      "time": "2026-12-22 13:41 UTC",
+      "timestamp": 1797946872,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_24",
+      "type": "diplomatic",
+      "actor": "israel",
+      "location": "Beirut",
+      "title": "Lebanon braces for a turbulent new year as Hezbollah stand-off collides with Israeli escalation",
+      "blurb": "Lebanon braces for a turbulent new year as Hezbollah stand-off collides with Israeli escalation Lebanon is heading into the new year caught between two fires: a political crisis at home that has pitted Hezbollah against the presidency and the government, and an Israeli escalat...",
+      "time": "2026-12-21 23:41 UTC",
+      "timestamp": 1797896472,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_25",
+      "type": "diplomatic",
+      "actor": "israel",
+      "location": "Jerusalem",
+      "title": "Under new management, it's business as usual for Israel's legal violations",
+      "blurb": "Under new management, it's business as usual for Israel's legal violations Submitted by Ralph Wilde on Thu, 12/17/2026 - 20:45 All other states have a legal duty to prevent, and the Palestinian people have a legal right to resist, these violations An Israeli soldier is picture...",
+      "time": "2026-12-21 09:41 UTC",
+      "timestamp": 1797846072,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_26",
+      "type": "diplomatic",
+      "actor": "israel",
+      "location": "Jerusalem",
+      "title": "Israel recalls UAE ambassador and close Netanyahu ally over alleged misconduct at Dubai bar",
+      "blurb": "Israel recalls UAE ambassador and close Netanyahu ally over alleged misconduct at Dubai bar Israeli Foreign Minister Yair Lapid has recalled the country\u2019s ambassador to the UAE, Yossi Shelley, and is considering dismissing him following a string of controversies, Israel\u2019s Chan...",
+      "time": "2026-12-20 19:41 UTC",
+      "timestamp": 1797795672,
+      "source": "Middle East Eye"
+    },
+    {
+      "id": "inc_27",
+      "type": "diplomatic",
+      "actor": "israel",
+      "location": "Gaza City",
+      "title": "Gaza's 2026: A year of death, displacement and deepening despair",
+      "blurb": "Gaza's 2026: A year of death, displacement and deepening despair In early January, Hassan al-Massri lived about one kilometre from Israel's so-called \u201cYellow Line\u201d in Bureij refugee camp, in the central Gaza Strip. By the end of December, it had crept to within 300 metres of h...",
+      "time": "2026-12-20 05:41 UTC",
+      "timestamp": 1797745272,
+      "source": "Middle East Eye"
     }
   ],
   "movements": []
